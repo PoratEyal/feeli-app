@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01C3695AA210613139D51F82 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0248B159F4DA33AC32D0166B /* PrivacyInfo.xcprivacy */; };
+		0862796B1FCD708F1A1D85E9 /* CardGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1949D0E8DC9BC7C4CBFB9D9B /* CardGridView.swift */; };
+		08FA69C439E62DADC6CCD146 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F1A5722E3622D5AB09977AE /* SettingsView.swift */; };
+		147F9B35124C0953B1B313D6 /* FeeliFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FFA14FC532BC8057585333E /* FeeliFont.swift */; };
+		2EDA023D4CF325EC1A58E8EC /* UsageEventModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E9D22085828E3ACA94206A /* UsageEventModel.swift */; };
+		3262B3A8446DDEFEA47C5BF5 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = F239443A4F71149257D0B1D7 /* Constants.swift */; };
+		49442BC34579C001DF8716F1 /* UserSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAEFDC8355510F4ADE121C7 /* UserSettingsModel.swift */; };
+		4DB1B7DE193E141223AB77A1 /* ButtonItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643344B20CBEBBB336652F72 /* ButtonItem.swift */; };
+		58E86E02D84CD448DF34D7F3 /* Categories.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B8D0B11D2DAE97AF75420B /* Categories.swift */; };
+		5CD8993A16CA3125F4BAF3F2 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32197DE4464892EDFBFF5FC3 /* AppStore.swift */; };
+		69AC3E89073BAC3D52F2960E /* Heebo-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E70CF66A5C650AA563764A6 /* Heebo-SemiBold.ttf */; };
+		72056DC34C1A8434E2B3DD63 /* Heebo-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4B264739E8854830F61D4B26 /* Heebo-Regular.ttf */; };
+		737C0119BD30192D60172A96 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6929B9ED00C94F1F1C5BCA08 /* Category.swift */; };
+		84FDF8A117D210BD99904649 /* TTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAD8845BF60BE3EEB68C75F3 /* TTSService.swift */; };
+		8E3A8436944A17721E02B0E8 /* Heebo-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2DF445366D904019F0AB5B5B /* Heebo-Bold.ttf */; };
+		95C0A8A0E41571B9ACAFD385 /* CardColorPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 096C25ABB65CB758BCDD0B71 /* CardColorPalette.swift */; };
+		973312A77801273D26FE7CC5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E381C57D33FA6B245CEDB3 /* RootView.swift */; };
+		A4845795DE0D708FEB1E4B39 /* AddWordSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEA162E7C6DB09D830CD239A /* AddWordSheet.swift */; };
+		AA742ACB76EEAFC5AA7787C6 /* Clarity in Frameworks */ = {isa = PBXBuildFile; productRef = 4F83B805A68ACA059B27B795 /* Clarity */; };
+		AF4F1B1C4853688C51420520 /* GenderedText.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD83A10B5DC77495C6F91035 /* GenderedText.swift */; };
+		AFFF7105623559DBDAC3C715 /* feeli-logo.png in Resources */ = {isa = PBXBuildFile; fileRef = FE52483476F8B74BA431F124 /* feeli-logo.png */; };
+		BD6735374089511A03ACB0E8 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79D34B890952BA1139921F32 /* APIClient.swift */; };
+		C3B7AE04E5CEE801ECB265B7 /* EmojiCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6AAB7EEB1F002D46498AB9 /* EmojiCardView.swift */; };
+		D09842C9A13F93D8FAC09626 /* EmojiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AD0B1016040A7954160FC9 /* EmojiService.swift */; };
+		D10227B715D22FBA7A80D1BB /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F417895084C42031758585 /* SidebarView.swift */; };
+		D85FBECB41162D993DA9477B /* MyWordModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7CC2ADD80BB3E01ABAD80F /* MyWordModel.swift */; };
+		DC3EAFAFFE8FAF201C8BD15B /* VoiceSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63102DD2375937E2417C9738 /* VoiceSelectorView.swift */; };
+		E37AC73C70985FAB2885C783 /* GenderHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDEDE75D9516B2047D2106A /* GenderHelper.swift */; };
+		F716C8988EB6F9A96A8B511D /* FeeliApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB6CBCC09BE89F2913EE6A54 /* FeeliApp.swift */; };
+		F9F25291BC5FE82B027F483B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 10B7E15D349A6DA2DCAFC11F /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0248B159F4DA33AC32D0166B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		096C25ABB65CB758BCDD0B71 /* CardColorPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardColorPalette.swift; sourceTree = "<group>"; };
+		0AAEFDC8355510F4ADE121C7 /* UserSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettingsModel.swift; sourceTree = "<group>"; };
+		10B7E15D349A6DA2DCAFC11F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1949D0E8DC9BC7C4CBFB9D9B /* CardGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardGridView.swift; sourceTree = "<group>"; };
+		24AD0B1016040A7954160FC9 /* EmojiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiService.swift; sourceTree = "<group>"; };
+		2C6AAB7EEB1F002D46498AB9 /* EmojiCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiCardView.swift; sourceTree = "<group>"; };
+		2DF445366D904019F0AB5B5B /* Heebo-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Heebo-Bold.ttf"; sourceTree = "<group>"; };
+		2E70CF66A5C650AA563764A6 /* Heebo-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Heebo-SemiBold.ttf"; sourceTree = "<group>"; };
+		30F417895084C42031758585 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		32197DE4464892EDFBFF5FC3 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		4B264739E8854830F61D4B26 /* Heebo-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Heebo-Regular.ttf"; sourceTree = "<group>"; };
+		4FFA14FC532BC8057585333E /* FeeliFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeeliFont.swift; sourceTree = "<group>"; };
+		63102DD2375937E2417C9738 /* VoiceSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSelectorView.swift; sourceTree = "<group>"; };
+		643344B20CBEBBB336652F72 /* ButtonItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonItem.swift; sourceTree = "<group>"; };
+		6929B9ED00C94F1F1C5BCA08 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		79D34B890952BA1139921F32 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		7BDEDE75D9516B2047D2106A /* GenderHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenderHelper.swift; sourceTree = "<group>"; };
+		9F1A5722E3622D5AB09977AE /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AAD8845BF60BE3EEB68C75F3 /* TTSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSService.swift; sourceTree = "<group>"; };
+		B3E9D22085828E3ACA94206A /* UsageEventModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageEventModel.swift; sourceTree = "<group>"; };
+		BE7CC2ADD80BB3E01ABAD80F /* MyWordModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWordModel.swift; sourceTree = "<group>"; };
+		C4E381C57D33FA6B245CEDB3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E4B8D0B11D2DAE97AF75420B /* Categories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categories.swift; sourceTree = "<group>"; };
+		F05C0DF9CE4F3E83BD5DE47E /* FeeliApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FeeliApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F239443A4F71149257D0B1D7 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		FB6CBCC09BE89F2913EE6A54 /* FeeliApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeeliApp.swift; sourceTree = "<group>"; };
+		FD83A10B5DC77495C6F91035 /* GenderedText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenderedText.swift; sourceTree = "<group>"; };
+		FE52483476F8B74BA431F124 /* feeli-logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "feeli-logo.png"; sourceTree = "<group>"; };
+		FEA162E7C6DB09D830CD239A /* AddWordSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWordSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E04EE9E68AAE0AA8BDB2AB9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA742ACB76EEAFC5AA7787C6 /* Clarity in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00CACAA4467208EAFA347BFD /* MyWords */ = {
+			isa = PBXGroup;
+			children = (
+				FEA162E7C6DB09D830CD239A /* AddWordSheet.swift */,
+			);
+			path = MyWords;
+			sourceTree = "<group>";
+		};
+		032EA54C26CB17E20E6E2ED0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				643344B20CBEBBB336652F72 /* ButtonItem.swift */,
+				6929B9ED00C94F1F1C5BCA08 /* Category.swift */,
+				FD83A10B5DC77495C6F91035 /* GenderedText.swift */,
+				0B6C6051506BA6DABE1718D9 /* DB */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0B6C6051506BA6DABE1718D9 /* DB */ = {
+			isa = PBXGroup;
+			children = (
+				BE7CC2ADD80BB3E01ABAD80F /* MyWordModel.swift */,
+				B3E9D22085828E3ACA94206A /* UsageEventModel.swift */,
+				0AAEFDC8355510F4ADE121C7 /* UserSettingsModel.swift */,
+			);
+			path = DB;
+			sourceTree = "<group>";
+		};
+		1994FF907AC587EDA4EDCB0F /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				2DF445366D904019F0AB5B5B /* Heebo-Bold.ttf */,
+				4B264739E8854830F61D4B26 /* Heebo-Regular.ttf */,
+				2E70CF66A5C650AA563764A6 /* Heebo-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		1B5AAEEA8C532C54D76E1230 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F05C0DF9CE4F3E83BD5DE47E /* FeeliApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		21551C10D179C2F0BEB2CCA7 /* Grid */ = {
+			isa = PBXGroup;
+			children = (
+				1949D0E8DC9BC7C4CBFB9D9B /* CardGridView.swift */,
+				2C6AAB7EEB1F002D46498AB9 /* EmojiCardView.swift */,
+			);
+			path = Grid;
+			sourceTree = "<group>";
+		};
+		31DD5076D7040DBE7237F4A6 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9F1A5722E3622D5AB09977AE /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		48F6634825897E7CE75BB9A6 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				32197DE4464892EDFBFF5FC3 /* AppStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		56BDEFF9F2200D5C090874B6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				79D34B890952BA1139921F32 /* APIClient.swift */,
+				24AD0B1016040A7954160FC9 /* EmojiService.swift */,
+				AAD8845BF60BE3EEB68C75F3 /* TTSService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		72C66C2168B6479E6FD98D0D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FE52483476F8B74BA431F124 /* feeli-logo.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A5E8AE4D2316499FEBC0E21A /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				E4B8D0B11D2DAE97AF75420B /* Categories.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		B9A23D8260891FE2CE9A9FAA /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				096C25ABB65CB758BCDD0B71 /* CardColorPalette.swift */,
+				F239443A4F71149257D0B1D7 /* Constants.swift */,
+				4FFA14FC532BC8057585333E /* FeeliFont.swift */,
+				7BDEDE75D9516B2047D2106A /* GenderHelper.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		D59A2FA7863E6A2A36CCFF3C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C4E381C57D33FA6B245CEDB3 /* RootView.swift */,
+				21551C10D179C2F0BEB2CCA7 /* Grid */,
+				00CACAA4467208EAFA347BFD /* MyWords */,
+				31DD5076D7040DBE7237F4A6 /* Settings */,
+				FC6EA6BE6E7FD1643C8BC97E /* Sidebar */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DC95D4226D2CF75F4BCB59E6 = {
+			isa = PBXGroup;
+			children = (
+				E4045EC297FD2AF52234868E /* FeeliApp */,
+				1B5AAEEA8C532C54D76E1230 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E4045EC297FD2AF52234868E /* FeeliApp */ = {
+			isa = PBXGroup;
+			children = (
+				10B7E15D349A6DA2DCAFC11F /* Assets.xcassets */,
+				FB6CBCC09BE89F2913EE6A54 /* FeeliApp.swift */,
+				0248B159F4DA33AC32D0166B /* PrivacyInfo.xcprivacy */,
+				A5E8AE4D2316499FEBC0E21A /* Data */,
+				1994FF907AC587EDA4EDCB0F /* Fonts */,
+				032EA54C26CB17E20E6E2ED0 /* Models */,
+				72C66C2168B6479E6FD98D0D /* Resources */,
+				56BDEFF9F2200D5C090874B6 /* Services */,
+				48F6634825897E7CE75BB9A6 /* Store */,
+				B9A23D8260891FE2CE9A9FAA /* Utilities */,
+				D59A2FA7863E6A2A36CCFF3C /* Views */,
+			);
+			path = FeeliApp;
+			sourceTree = "<group>";
+		};
+		FC6EA6BE6E7FD1643C8BC97E /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				30F417895084C42031758585 /* SidebarView.swift */,
+				63102DD2375937E2417C9738 /* VoiceSelectorView.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		190ABECD2B3E2CF706A6DB49 /* FeeliApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 27E54A23A23F8DF6EE4A57AF /* Build configuration list for PBXNativeTarget "FeeliApp" */;
+			buildPhases = (
+				2ABF0B3A8240A61CA43E8A81 /* Sources */,
+				83D3E42D6AEDED8DB7CE7698 /* Resources */,
+				E04EE9E68AAE0AA8BDB2AB9F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FeeliApp;
+			packageProductDependencies = (
+				4F83B805A68ACA059B27B795 /* Clarity */,
+			);
+			productName = FeeliApp;
+			productReference = F05C0DF9CE4F3E83BD5DE47E /* FeeliApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B7420699D35D12E4AD21FF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					190ABECD2B3E2CF706A6DB49 = {
+						DevelopmentTeam = M2892NQWW7;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CFF3749EECAE542067C13093 /* Build configuration list for PBXProject "FeeliApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = he;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				he,
+			);
+			mainGroup = DC95D4226D2CF75F4BCB59E6;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EDF41E6B47821BF1F066744E /* XCRemoteSwiftPackageReference "clarity-apps" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				190ABECD2B3E2CF706A6DB49 /* FeeliApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		83D3E42D6AEDED8DB7CE7698 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9F25291BC5FE82B027F483B /* Assets.xcassets in Resources */,
+				8E3A8436944A17721E02B0E8 /* Heebo-Bold.ttf in Resources */,
+				72056DC34C1A8434E2B3DD63 /* Heebo-Regular.ttf in Resources */,
+				69AC3E89073BAC3D52F2960E /* Heebo-SemiBold.ttf in Resources */,
+				01C3695AA210613139D51F82 /* PrivacyInfo.xcprivacy in Resources */,
+				AFFF7105623559DBDAC3C715 /* feeli-logo.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2ABF0B3A8240A61CA43E8A81 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD6735374089511A03ACB0E8 /* APIClient.swift in Sources */,
+				A4845795DE0D708FEB1E4B39 /* AddWordSheet.swift in Sources */,
+				5CD8993A16CA3125F4BAF3F2 /* AppStore.swift in Sources */,
+				4DB1B7DE193E141223AB77A1 /* ButtonItem.swift in Sources */,
+				95C0A8A0E41571B9ACAFD385 /* CardColorPalette.swift in Sources */,
+				0862796B1FCD708F1A1D85E9 /* CardGridView.swift in Sources */,
+				58E86E02D84CD448DF34D7F3 /* Categories.swift in Sources */,
+				737C0119BD30192D60172A96 /* Category.swift in Sources */,
+				3262B3A8446DDEFEA47C5BF5 /* Constants.swift in Sources */,
+				C3B7AE04E5CEE801ECB265B7 /* EmojiCardView.swift in Sources */,
+				D09842C9A13F93D8FAC09626 /* EmojiService.swift in Sources */,
+				F716C8988EB6F9A96A8B511D /* FeeliApp.swift in Sources */,
+				147F9B35124C0953B1B313D6 /* FeeliFont.swift in Sources */,
+				E37AC73C70985FAB2885C783 /* GenderHelper.swift in Sources */,
+				AF4F1B1C4853688C51420520 /* GenderedText.swift in Sources */,
+				D85FBECB41162D993DA9477B /* MyWordModel.swift in Sources */,
+				973312A77801273D26FE7CC5 /* RootView.swift in Sources */,
+				08FA69C439E62DADC6CCD146 /* SettingsView.swift in Sources */,
+				D10227B715D22FBA7A80D1BB /* SidebarView.swift in Sources */,
+				84FDF8A117D210BD99904649 /* TTSService.swift in Sources */,
+				2EDA023D4CF325EC1A58E8EC /* UsageEventModel.swift in Sources */,
+				49442BC34579C001DF8716F1 /* UserSettingsModel.swift in Sources */,
+				DC3EAFAFFE8FAF201C8BD15B /* VoiceSelectorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2BD110D999AE3B51F007C6DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Feeli;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feeli.app;
+				PRODUCT_NAME = FeeliApp;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4E6716A4576B261FB9CD6C0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = M2892NQWW7;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		634FA78125EBB1A27A21725B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = M2892NQWW7;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6CE1CDF582FB09F11CF68540 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Feeli;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feeli.app;
+				PRODUCT_NAME = FeeliApp;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		27E54A23A23F8DF6EE4A57AF /* Build configuration list for PBXNativeTarget "FeeliApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CE1CDF582FB09F11CF68540 /* Debug */,
+				2BD110D999AE3B51F007C6DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CFF3749EECAE542067C13093 /* Build configuration list for PBXProject "FeeliApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E6716A4576B261FB9CD6C0E /* Debug */,
+				634FA78125EBB1A27A21725B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EDF41E6B47821BF1F066744E /* XCRemoteSwiftPackageReference "clarity-apps" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/microsoft/clarity-apps";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4F83B805A68ACA059B27B795 /* Clarity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EDF41E6B47821BF1F066744E /* XCRemoteSwiftPackageReference "clarity-apps" */;
+			productName = Clarity;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1B7420699D35D12E4AD21FF3 /* Project object */;
+}
